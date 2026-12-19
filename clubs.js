@@ -117,5 +117,28 @@ window.CLUBS = [
     },
     "alliances": [],
     "rivalries": [{ "clubId": "fc-nordhafen", "group": "Nordfront 04" }]
+  }, 
+  {
+    "id": "psg",
+    "name": "Paris Saint-Germain",
+    "firms": [],
+    "ultras": [],
+    "alliances": [
+      { "clubId": "naples", "notes": "" },
+      { "clubId": "toulouse", "notes": "Youth Tolosa & KOB" },
+      { "clubId": "kaiserslautern", "notes": "Rot Front & KOB" },
+      { "clubId": "fc-koln", "notes": "Supras" },
+      { "clubId": "fluminense", "notes": "" },
+      { "clubId": "toulon", "notes": "" },
+      { "clubId": "celtic", "notes": "" },
+      { "clubId": "reims", "notes": "KOB + JB, MeSoS Reims" }
+    ],
+    "rivalries": [
+      { "clubId": "marseille" },
+      { "clubId": "nice" },
+      { "clubId": "lyon" },
+      { "clubId": "bordeaux" },
+      { "clubId": "barcelone" }
+    ]
   }
 ];
