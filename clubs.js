@@ -132,5 +132,5 @@ window.CLUBS = [
           "fights": [
             { "date": "2025-11-08", "opponent": "Brizak Nancy", "format": "15 vs 15", "category": "Open", "duration": "1 min 50 s", "result": "loss" },
             { "date": "2024-09-07", "opponent": "Nordfront 04", "format": "15 vs 15", "category": "U-23", "duration": "1 min 12 s", "result": "win" }
-          },
-        {
+    },
+  ]; 
