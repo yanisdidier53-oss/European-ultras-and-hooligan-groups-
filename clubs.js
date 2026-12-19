@@ -119,26 +119,18 @@ window.CLUBS = [
     "rivalries": [{ "clubId": "fc-nordhafen", "group": "Nordfront 04" }]
   }, 
   {
-    "id": "psg",
-    "name": "Paris Saint-Germain",
-    "firms": [],
-    "ultras": [],
-    "alliances": [
-      { "clubId": "naples", "notes": "" },
-      { "clubId": "toulouse", "notes": "Youth Tolosa & KOB" },
-      { "clubId": "kaiserslautern", "notes": "Rot Front & KOB" },
-      { "clubId": "fc-koln", "notes": "Supras" },
-      { "clubId": "fluminense", "notes": "" },
-      { "clubId": "toulon", "notes": "" },
-      { "clubId": "celtic", "notes": "" },
-      { "clubId": "reims", "notes": "KOB + JB, MeSoS Reims" }
-    ],
-    "rivalries": [
-      { "clubId": "marseille" },
-      { "clubId": "nice" },
-      { "clubId": "lyon" },
-      { "clubId": "bordeaux" },
-      { "clubId": "barcelone" }
-    ]
-  }
-];
+    "id": "paris-saint-germain",
+    "name": "Paris SG",
+    "crest": "PSG",
+    "country": { "code": "FR", "name": "France" },
+    "city": "Paris",
+    "groups": {
+      "firms": [
+        {
+          "name": "Indep VA",
+          "status": "active",
+          "fights": [
+            { "date": "2025-11-08", "opponent": "Brizak Nancy", "format": "15 vs 15", "category": "Open", "duration": "1 min 50 s", "result": "loss" },
+            { "date": "2024-09-07", "opponent": "Nordfront 04", "format": "15 vs 15", "category": "U-23", "duration": "1 min 12 s", "result": "win" }
+          ]
+        }
