@@ -3,7 +3,7 @@ window.CLUBS = [
     "id": "as-nancy-lorraine",
     "name": "AS Nancy Lorraine",
     "crest": "ASNL",
-    "country": { "code": "FR", "name": France" },
+    "country": { "code": "FR", "name": "France" },
     "city": "Nancy",
     "groups": {
       "firms": [
