@@ -137,7 +137,7 @@ window.CLUBS = [
     ]
   },
   "alliances": [],
-  "rivalries": []
+  "rivalries": [], 
 }
 ];
     
