@@ -25,14 +25,16 @@ window.CLUBS = [
           ]
         },
         {
-          "name": "Dockside Crew",
+          "name": "Brizak Nancy",
           "status": "historical",
           "fights": [
             { "date": "2022-10-08", "opponent": "Westkai 93", "format": "10 vs 10", "category": "Open", "duration": "1 min 11 s", "result": "win" },
             { "date": "2022-04-09", "opponent": "Grey Pier", "format": "12 vs 12", "category": "Open", "duration": "0 min 53 s", "result": "loss" },
             { "date": "2021-09-25", "opponent": "Rookhaven Crew", "format": "10 vs 10", "category": "Open", "duration": "1 min 09 s", "result": "win" },
             { "date": "2020-10-10", "opponent": "Eisenblock", "format": "15 vs 15", "category": "Open", "duration": "1 min 21 s", "result": "win" },
-            { "date": "2019-05-18", "opponent": "Westkai 93", "format": "10 vs 10", "category": "Open", "duration": "0 min 44 s", "result": "loss" }
+            { "date": "2019-05-18", "opponent": "Westkai 93", "format": "10 vs 10", "category": "Open", "duration": "0 min 44 s", "result": "loss" },
+            { "date": "2024-01-30", "opponent": "Indep VA", "format": "10 vs 10", "category": "Open", "duration": "0 min 44 s", "result": "win" },
+            { "date": "2021-06-10", "opponent": "Indep VA", "format": "16 vs 15", "category": "Open", "duration": "0 min 36 s", "result": "win" }
           ]
         }
       ],
@@ -130,8 +132,8 @@ window.CLUBS = [
           "name": "Indep VA",
           "status": "active",
           "fights": [
-            { "date": "2025-11-08", "opponent": "Brizak Nancy", "format": "15 vs 15", "category": "Open", "duration": "1 min 50 s", "result": "loss" },
-            { "date": "2024-09-07", "opponent": "Nordfront 04", "format": "15 vs 15", "category": "U-23", "duration": "1 min 12 s", "result": "win" }
+            { "date": "2024-01-30", "opponent": "Brizak Nancy", "format": "10 vs 10", "category": "Open", "duration": "0 min 44 s", "result": "loss" }, 
+            { "date": "2021-06-10", "opponent": "Brizak Nancy", "format": "16 vs 15", "category": "Open", "duration": "0 min 36 s", "result": "loss" }
         ]
       }
     ]
